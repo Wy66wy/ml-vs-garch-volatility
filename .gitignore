@@ -1,0 +1,15 @@
+# EODHD market data and everything computed from it (not redistributed)
+data/
+cache/
+results/
+
+# Secrets
+.env
+*token*.txt
+
+# Python and system files
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
